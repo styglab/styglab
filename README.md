@@ -115,7 +115,7 @@ through a structured semantic layer.
 ### Languages & Backend
 
 <p>
-<img src="https://skillicons.dev/icons?i=python,fastapi,ts&theme=dark" />
+<img src="https://skillicons.dev/icons?i=python,fastapi&theme=dark" />
 </p>
 
 ### AI & Machine Learning
