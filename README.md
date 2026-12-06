@@ -154,34 +154,53 @@ Designing reproducible and manageable AI development environments.
 
 ---
 
+
 ## Architecture & Research Interests
+
+### Semantic Architecture
 
 ```text
                  AI APPLICATIONS
-                       |
-                 AI CAPABILITIES
-                       |
-              SEMANTIC LAYER
-                       |
-          +------------+------------+
-          |            |            |
-       ONTOLOGY      MAPPING      METADATA
-          |            |            |
-          +------------+------------+
-                       |
-                 DATA SOURCES
-                       |
-          +------------+------------+
-          |            |            |
-          API          DB        DOCUMENTS
+                  Agents / LLM / RAG
+                        |
+                        v
+                 SEMANTIC RUNTIME
+             Published Ontology
+             Approved Bindings
+                 Capabilities
+                        |
+          +-------------+-------------+
+          |             |             |
+          v             v             v
+      SOURCE        ONTOLOGY       MAPPING
+     REGISTRY       REGISTRY      REGISTRY
+          |             |             |
+          +-------------+-------------+
+                        |
+                        v
+                   DATA SOURCES
+               API / DB / Documents
 ```
 
-Areas I'm continuously exploring:
+### Design Principles
+
+- **Ontology-driven:** Represent business concepts,
+  entities, properties, and relationships.
+- **Semantic Mapping:** Connect heterogeneous
+  data sources through shared business meaning.
+- **Capability-oriented:** Expose business operations
+  through reusable AI capabilities.
+- **Governance-aware:** Manage validation,
+  approval, and traceability of semantic definitions.
+- **Composable Architecture:** Keep sources,
+  ontology, mappings, and runtime independently manageable.
+
+### Research Interests
 
 - AI-native data architecture
 - Executable business ontology
-- Context engineering
 - Semantic data integration
+- Context engineering
 - Agentic AI systems
 - Production-grade LLM infrastructure
 
