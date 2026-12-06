@@ -36,41 +36,43 @@ through a structured semantic layer.
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td width="33%" valign="top">
 
-### AI Platform Engineering
+### AI Engineering
 
 - AI Platform Architecture
-- Model Serving & Deployment
-- AI Application Integration
-- Data & Model Pipelines
+- LLM / RAG
+- Information Extraction
+- Document Intelligence
+- AI Application Development
 
 </td>
-<td width="50%" valign="top">
+<td width="33%" valign="top">
 
-### Ontology & Semantic Layer
+### Semantic Engineering
 
+- Ontology Design
+- Semantic Layer
 - Domain Modeling
-- Ontology Registry
-- Semantic Mapping
-- Knowledge Graph
 - Metadata Management
+- Knowledge Graph
+- Semantic Mapping
+
+</td>
+<td width="33%" valign="top">
+
+### Infrastructure Engineering
+
+- MLOps / LLMOps
+- Model Serving
+- Docker / Kubernetes
+- Backend Architecture
+- Data Pipelines
+- Distributed Systems
 
 </td>
 </tr>
-<tr>
-<td width="50%" valign="top">
-
-### LLMOps / MLOps
-
-- MLflow
-- Experiment Tracking
-- Model Registry
-- Model Lifecycle Management
-- Containerized Deployment
-
-</td>
-<td width="50%" valign="top">
+</table>
 
 ### LLM / RAG
 
