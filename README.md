@@ -82,7 +82,8 @@ through a structured semantic layer.
 ### Languages & Backend
 
 <p>
-<img src="https://skillicons.dev/icons?i=python,fastapi&theme=dark" />
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
 </p>
 
 ### AI & Machine Learning
