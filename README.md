@@ -228,7 +228,5 @@ Areas I'm continuously exploring:
 
 **AI · Ontology · Data · Infrastructure**
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:312E81,100:0F172A&height=70&section=footer" width="100%" />
-
 </div>
 
