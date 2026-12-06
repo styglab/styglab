@@ -23,23 +23,6 @@ Designing and building intelligent systems through
 
 </div>
 
-## GitHub Activity
-
-<p align="center">
-  <picture>
-    <source
-      media="(prefers-color-scheme: dark)"
-      srcset="./assets/contributions.dark.svg"
-    />
-    <img
-      src="./assets/contributions.light.svg"
-      width="100%"
-      alt="GitHub Contribution Heatmap"
-    />
-  </picture>
-</p>
-
-
 ---
 
 ## About Me
