@@ -32,6 +32,7 @@ through a structured semantic layer.
 
 ---
 
+
 ## Core Expertise
 
 <table>
@@ -69,42 +70,6 @@ through a structured semantic layer.
 - Backend Architecture
 - Data Pipelines
 - Distributed Systems
-
-</td>
-</tr>
-</table>
-
-### LLM / RAG
-
-- Retrieval-Augmented Generation
-- Information Extraction
-- Document Intelligence
-- Embedding & Reranking
-- LLM Integration
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### Backend & Infrastructure
-
-- Python / FastAPI
-- Docker / Kubernetes / K3s
-- PostgreSQL / Redis
-- MinIO
-- Linux / Nginx
-
-</td>
-<td width="50%" valign="top">
-
-### Engineering Philosophy
-
-- Design before implementation
-- Reusable architecture
-- Data-driven systems
-- Production-oriented engineering
-- Open and interoperable systems
 
 </td>
 </tr>
