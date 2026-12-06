@@ -1,25 +1,11 @@
-
 <!-- ==================== HEADER ==================== -->
 
 <div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0F172A,50:172554,100:312E81&height=190&section=header&text=AI%20PLATFORM%20ENGINEER&fontSize=34&fontColor=FFFFFF&animation=fadeIn&fontAlignY=40&desc=Building%20Intelligent%20Systems%20%7C%20Semantic%20Layers%20%7C%20AI%20Infrastructure&descAlignY=65&descSize=13" width="100%" />
-
-<br/>
-
+  
 **AI Platform Engineer | LLM Engineer | Semantic Layer Architect**
 
 Designing and building intelligent systems through  
 **AI · Data · Ontology · Infrastructure**
-
-<br/>
-
-<a href="https://github.com/YOUR_USERNAME">
-  <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white"/>
-</a>
-<a href="https://www.linkedin.com/">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white"/>
-</a>
 
 </div>
 
