@@ -13,23 +13,20 @@ Designing and building intelligent systems through
 
 ## About Me
 
-I'm an AI Engineer focused on designing and building
-production-ready AI systems.
+I'm an AI Engineer specializing in building
+production-ready AI systems and intelligent data platforms.
 
-My work spans the entire AI engineering lifecycle,
-from data processing and LLM application development
-to model serving and infrastructure deployment.
+My engineering interests span AI application development,
+semantic data modeling, and scalable AI infrastructure.
 
-Currently interested in building AI platforms that
-connect business data, domain knowledge, and AI capabilities
-through a structured semantic layer.
+I focus on connecting LLM capabilities with structured business
+knowledge through ontology, metadata, and semantic layers.
 
-- AI Application & Platform Engineering
-- LLM / RAG / Information Extraction
-- Ontology & Semantic Layer Design
-- MLOps / LLMOps Infrastructure
-- Backend Architecture & Distributed Systems
-
+- Designing and implementing AI platforms
+- Building LLM / RAG applications
+- Modeling domain knowledge and semantic relationships
+- Developing MLOps / LLMOps infrastructure
+- Engineering scalable backend and data systems
 ---
 
 
