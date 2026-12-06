@@ -86,28 +86,30 @@ through a structured semantic layer.
 
 ### AI & Machine Learning
 
-<p>
-<img src="https://img.shields.io/badge/LLM-8B5CF6?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/RAG-6366F1?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/vLLM-2563EB?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/MLflow-0194E2?style=for-the-badge"/>
-</p>
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+![vLLM](https://img.shields.io/badge/vLLM-2563EB?style=for-the-badge)
+
+### Data Engineering & MLOps
+
+![Prefect](https://img.shields.io/badge/Prefect-070E10?style=for-the-badge&logo=prefect&logoColor=white)
+![MLflow](https://img.shields.io/badge/MLflow-0194E2?style=for-the-badge&logo=mlflow&logoColor=white)
+![OpenMetadata](https://img.shields.io/badge/OpenMetadata-7147E8?style=for-the-badge)
+
+### Database & Storage
+
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
+![MinIO](https://img.shields.io/badge/MinIO-C72E49?style=for-the-badge&logo=minio&logoColor=white)
 
 ### Infrastructure & DevOps
 
-<p>
-<img src="https://skillicons.dev/icons?i=docker,kubernetes,linux,nginx,redis,postgres&theme=dark" />
-</p>
-
-### Data & Storage
-
-<p>
-<img src="https://img.shields.io/badge/MinIO-C72E49?style=for-the-badge&logo=minio&logoColor=white"/>
-<img src="https://img.shields.io/badge/Metadata-475569?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Ontology-4338CA?style=for-the-badge"/>
-<img src="https://img.shields.io/badge/Knowledge%20Graph-0F766E?style=for-the-badge"/>
-</p>
+![Linux](https://img.shields.io/badge/Linux-333333?style=for-the-badge&logo=linux&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
+![Argo CD](https://img.shields.io/badge/Argo_CD-EF7B4D?style=for-the-badge&logo=argo&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
 ---
 
