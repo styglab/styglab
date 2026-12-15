@@ -1,25 +1,10 @@
-<!-- ==================== HEADER ==================== -->
-
-<div align="center">
-  
-**AI Platform Engineer | LLM Engineer | Semantic Layer Architect**
-
-Designing and building intelligent systems through  
-**AI · Data · Ontology · Infrastructure**
-
-</div>
-
----
-
-## GitHub Contributions
-
 <div align="center">
 
-<img
-  src="https://ghchart.rshah.org/styglab"
-  alt="GitHub Contribution Graph"
-  width="100%"
-/>
+# AI Platform Engineer
+
+**Building the foundation for AI-driven systems.**
+
+AI · Data · Knowledge · Infrastructure
 
 </div>
 
@@ -27,64 +12,26 @@ Designing and building intelligent systems through
 
 ## About Me
 
-I'm an AI Engineer specializing in building
-production-ready AI systems and intelligent data platforms.
+I'm an AI Platform Engineer focused on designing and building
+scalable, reliable, and production-grade AI systems.
 
-My engineering interests span AI application development,
-semantic data modeling, and scalable AI infrastructure.
+My work spans machine learning, LLM applications, data engineering,
+and AI infrastructure, connecting development with production operations.
 
-I focus on connecting LLM capabilities with structured business
-knowledge through ontology, metadata, and semantic layers.
+I'm particularly interested in integrating ontology and semantic
+architecture into AI platforms, enabling intelligent agents to understand
+business context and operate on enterprise data.
 
-- Designing and implementing AI platforms
-- Building LLM / RAG applications
-- Modeling domain knowledge and semantic relationships
-- Developing MLOps / LLMOps infrastructure
-- Engineering scalable backend and data systems
 ---
 
+## Engineering Focus
 
-## Core Expertise
-
-<table>
-<tr>
-<td width="33%" valign="top">
-
-### AI Engineering
-
-- AI Platform Architecture
-- LLM / RAG
-- Information Extraction
-- Document Intelligence
-- AI Application Development
-
-</td>
-<td width="33%" valign="top">
-
-### Semantic Engineering
-
-- Ontology Design
-- Semantic Layer
-- Domain Modeling
-- Metadata Management
-- Knowledge Graph
-- Semantic Mapping
-
-</td>
-<td width="33%" valign="top">
-
-### Infrastructure Engineering
-
-- MLOps / LLMOps
-- Model Serving
-- Docker / Kubernetes
-- Backend Architecture
-- Data Pipelines
-- Distributed Systems
-
-</td>
-</tr>
-</table>
+| Domain | Focus Areas |
+| :--- | :--- |
+| **AI Engineering** | Machine Learning, LLM, RAG, Agentic AI, Document Intelligence |
+| **Data Engineering** | Data Architecture, ETL/ELT, Workflow Orchestration, Metadata, Data Quality |
+| **Semantic Engineering** | Ontology, Knowledge Graph, Semantic Layer, Domain Modeling |
+| **Platform Engineering** | MLOps, LLMOps, Model Serving, GitOps, Infrastructure Automation |
 
 ---
 
@@ -93,6 +40,7 @@ knowledge through ontology, metadata, and semantic layers.
 ### Languages & Backend
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-475569?style=for-the-badge)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
 
 ### AI & Machine Learning
@@ -104,6 +52,7 @@ knowledge through ontology, metadata, and semantic layers.
 
 ### Data Engineering & MLOps
 
+![Apache Airflow](https://img.shields.io/badge/Airflow-017CEE?style=for-the-badge&logo=apacheairflow&logoColor=white)
 ![Prefect](https://img.shields.io/badge/Prefect-070E10?style=for-the-badge&logo=prefect&logoColor=white)
 ![MLflow](https://img.shields.io/badge/MLflow-0194E2?style=for-the-badge&logo=mlflow&logoColor=white)
 ![OpenMetadata](https://img.shields.io/badge/OpenMetadata-7147E8?style=for-the-badge)
@@ -121,110 +70,63 @@ knowledge through ontology, metadata, and semantic layers.
 ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
 ![Argo CD](https://img.shields.io/badge/Argo_CD-EF7B4D?style=for-the-badge&logo=argo&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 
 ---
 
-## Featured Engineering Projects
+## Architecture Vision
 
-### 01. AI Platform Engineering
+### Ontology-driven AI Platform
 
-Building infrastructure for scalable AI applications.
-
-- Containerized AI services
-- LLM model serving
-- Model lifecycle management
-- Distributed inference architecture
-
-### 02. Semantic Layer & Ontology Engine
-
-Exploring how AI can understand and operate on business data
-through a unified semantic model.
-
-- Ontology Registry
-- Source Registry
-- Semantic Mapping
-- Object / Relationship Modeling
-- Capability-driven architecture
-
-### 03. Document Intelligence
-
-Extracting structured knowledge from unstructured documents.
-
-- Document parsing
-- Information extraction
-- Attribute normalization
-- Entity and relationship resolution
-- Structured data generation
-
-### 04. LLMOps Infrastructure
-
-Designing reproducible and manageable AI development environments.
-
-- MLflow
-- MinIO
-- Docker
-- Kubernetes / K3s
-- Automated deployment pipelines
-
----
-
-
-## Architecture & Research Interests
-
-### Semantic Architecture
+Exploring how AI platforms can unify data, business knowledge,
+intelligent agents, and infrastructure.
 
 ```text
-                 AI APPLICATIONS
-                  Agents / LLM / RAG
-                        |
-                        v
-                 SEMANTIC RUNTIME
-             Published Ontology
-             Approved Bindings
-                 Capabilities
-                        |
-          +-------------+-------------+
-          |             |             |
-          v             v             v
-      SOURCE        ONTOLOGY       MAPPING
-     REGISTRY       REGISTRY      REGISTRY
-          |             |             |
-          +-------------+-------------+
-                        |
-                        v
-                   DATA SOURCES
-               API / DB / Documents
+              AI APPLICATIONS
+           Agents · RAG · AI Services
+                      │
+                      ▼
+              AGENT & MODEL LAYER
+         LLMs · ML Models · Agent Skills
+                      │
+                      ▼
+                SEMANTIC LAYER
+       Ontology · Business Objects · MCP
+          Knowledge · Capabilities
+                      │
+                      ▼
+                  DATA LAYER
+       Pipelines · Metadata · Data Sources
+                      │
+                      ▼
+              PLATFORM FOUNDATION
+      DataOps · MLOps · LLMOps · GitOps
+                      │
+                      ▼
+                INFRASTRUCTURE
+      Compute · GPU · Network · Storage
 ```
 
-### Design Principles
+---
 
-- **Ontology-driven:** Represent business concepts,
-  entities, properties, and relationships.
-- **Semantic Mapping:** Connect heterogeneous
-  data sources through shared business meaning.
-- **Capability-oriented:** Expose business operations
-  through reusable AI capabilities.
-- **Governance-aware:** Manage validation,
-  approval, and traceability of semantic definitions.
-- **Composable Architecture:** Keep sources,
-  ontology, mappings, and runtime independently manageable.
+## Currently Exploring
 
-### Research Interests
+- Ontology-driven AI platforms and semantic runtimes
+- Agent orchestration, reusable skills, and context engineering
+- Model Context Protocol (MCP)
+- Multi-tenant AI development platforms
+- Infrastructure automation and distributed AI systems
 
-- AI-native data architecture
-- Executable business ontology
-- Semantic data integration
-- Context engineering
-- Agentic AI systems
-- Production-grade LLM infrastructure
+![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langgraph&logoColor=white)
+![MCP](https://img.shields.io/badge/MCP-000000?style=for-the-badge)
+![Agent Skills](https://img.shields.io/badge/Agent_Skills-6B4FBB?style=for-the-badge)
+![Ansible](https://img.shields.io/badge/Ansible-EE0000?style=for-the-badge&logo=ansible&logoColor=white)
+![Helm](https://img.shields.io/badge/Helm-0F1689?style=for-the-badge&logo=helm&logoColor=white)
 
 ---
 
 <div align="center">
 
-### Building the foundation for AI-driven systems.
-
-**AI · Ontology · Data · Infrastructure**
+**Learning. Designing. Building.**
 
 </div>
-
